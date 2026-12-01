@@ -1,1 +1,1 @@
-((nil . ((compile-command . "./run.sh 2025."))))
+((nil . ((compile-command . "./run.sh 2026."))))
