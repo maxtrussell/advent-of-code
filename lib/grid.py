@@ -15,6 +15,10 @@ class Point:
     def div(self, k: int) -> 'Point':
         return Point(self.x / k, self.y / k)
 
+    # Rotates the point 90deg clockwise
+    def rotate(self) -> 'Point':
+        return Point(-self.y, self.x)
+
     def __neg__(self) -> 'Point':
         return Point(-self.x, -self.y)
 
